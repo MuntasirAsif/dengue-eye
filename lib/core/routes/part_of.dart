@@ -1,0 +1,30 @@
+import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../src/feature/analysis/presentation/view/analysis_screen.dart';
+import '../../src/feature/authentication/presentation/view/forgot_password/forgot_password_screen.dart';
+import '../../src/feature/authentication/presentation/view/login/login_screen.dart';
+import '../../src/feature/authentication/presentation/view/register/register_screen.dart';
+import '../../src/feature/authentication/presentation/view/reset_password/reset_password_screen.dart';
+import '../../src/feature/campaigns/presentation/view/campaign_detail_screen.dart';
+import '../../src/feature/campaigns/presentation/view/campaigns_screen.dart';
+import '../../src/feature/campaigns/presentation/view/create_campaign_screen.dart';
+import '../../src/feature/home/presentation/bottom_nav_bar/view/bottom_nav_bar.dart';
+import '../../src/feature/intelligence/presentation/view/intelligence_screen.dart';
+import '../../src/feature/map/presentation/view/map_screen.dart';
+import '../../src/feature/map/presentation/view/report_detail_screen.dart';
+import '../../src/feature/me/presentation/view/me_screen.dart';
+import '../../src/feature/me/presentation/view/my_campaigns_screen.dart';
+import '../../src/feature/me/presentation/view/activity_screen.dart';
+import '../../src/feature/me/presentation/view/my_reports_screen.dart';
+import '../../src/feature/processing/presentation/view/processing_screen.dart';
+import '../../src/feature/report/presentation/view/report_screen.dart';
+import '../../src/feature/splash/presentation/view/splash_screen.dart';
+import '../providers/go_router_refresh_provider.dart';
+import '../providers/navigator_key_provider.dart';
+import '../service/cache/secure_token_store.dart';
+import 'custom_transition_page.dart';
+import 'route_const.dart';
+
+part 'route_config.dart';
