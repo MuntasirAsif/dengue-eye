@@ -1,0 +1,215 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-1",
+        "ward_name": "Ward No-1",
+        "city_name": "Dhaka",
+        "area_name": "Lalbagh and Chakbazar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3650, 23.7100],
+            [90.3800, 23.7100],
+            [90.3800, 23.7250],
+            [90.3650, 23.7250],
+            [90.3650, 23.7100]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-2",
+        "ward_name": "Ward No-2",
+        "city_name": "Dhaka",
+        "area_name": "Lalbagh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3800, 23.7100],
+            [90.3950, 23.7100],
+            [90.3950, 23.7250],
+            [90.3800, 23.7250],
+            [90.3800, 23.7100]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-16",
+        "ward_name": "Ward No-16",
+        "city_name": "Dhaka",
+        "area_name": "Kafrul and North Kafrul"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3650, 23.7900],
+            [90.3800, 23.7900],
+            [90.3800, 23.8050],
+            [90.3650, 23.8050],
+            [90.3650, 23.7900]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-17",
+        "ward_name": "Ward No-17",
+        "city_name": "Dhaka",
+        "area_name": "Kafrul and North Kafrul"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3800, 23.7900],
+            [90.3950, 23.7900],
+            [90.3950, 23.8050],
+            [90.3800, 23.8050],
+            [90.3800, 23.7900]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-32",
+        "ward_name": "Ward No-32",
+        "city_name": "Dhaka",
+        "area_name": "Mohammadpur and Town Hall"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3500, 23.7450],
+            [90.3650, 23.7450],
+            [90.3650, 23.7600],
+            [90.3500, 23.7600],
+            [90.3500, 23.7450]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-33",
+        "ward_name": "Ward No-33",
+        "city_name": "Dhaka",
+        "area_name": "Mohammadpur and Adabar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3650, 23.7450],
+            [90.3800, 23.7450],
+            [90.3800, 23.7600],
+            [90.3650, 23.7600],
+            [90.3650, 23.7450]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-48",
+        "ward_name": "Ward No-48",
+        "city_name": "Dhaka",
+        "area_name": "South Badda and Badda"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.4250, 23.7750],
+            [90.4400, 23.7750],
+            [90.4400, 23.7900],
+            [90.4250, 23.7900],
+            [90.4250, 23.7750]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-49",
+        "ward_name": "Ward No-49",
+        "city_name": "Dhaka",
+        "area_name": "Badda and North Badda"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.4400, 23.7750],
+            [90.4550, 23.7750],
+            [90.4550, 23.7900],
+            [90.4400, 23.7900],
+            [90.4400, 23.7750]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-65",
+        "ward_name": "Ward No-65",
+        "city_name": "Dhaka",
+        "area_name": "Dhanmondi and West Dhanmondi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3700, 23.7350],
+            [90.3850, 23.7350],
+            [90.3850, 23.7500],
+            [90.3700, 23.7500],
+            [90.3700, 23.7350]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_no": "Ward No-66",
+        "ward_name": "Ward No-66",
+        "city_name": "Dhaka",
+        "area_name": "Kalabagan and Dhanmondi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [90.3850, 23.7350],
+            [90.4000, 23.7350],
+            [90.4000, 23.7500],
+            [90.3850, 23.7500],
+            [90.3850, 23.7350]
+          ]
+        ]
+      }
+    }
+  ]
+}
